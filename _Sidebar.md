@@ -1,6 +1,7 @@
 ## Teamwork Agreement
 > ### [Definition of Done](https://github.com/hertie-dsa-26/project-scrumit/wiki/Definition-of-Done)
 > ### [Communication Protocol](https://github.com/hertie-dsa-26/project-scrumit/wiki/Communication-Protocol)
+> ### [Coding Best Practices](https://github.com/hertie-dsa-26/project-scrumit/wiki/Coding-Best-Practices)
 
 ## GitHub Workflow
 > ### [Layered System Design](https://github.com/hertie-dsa-26/project-scrumit/wiki/Layered-System-Design)
