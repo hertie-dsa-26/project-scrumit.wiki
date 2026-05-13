@@ -417,6 +417,96 @@ Friday | Stand-up(date) | Stand-up(date) | Stand-up(date)
 <blockquote>
 <p><strong>OUTPUT:</strong> Refined Sprint Backlog</p>
 </blockquote>
+# 2.1 Product Backlog Creation (20 min)
+
+Brainstorm ALL tasks needed for Sprint 0
+
+- Group similar tasks
+- Identify dependencies
+- Estimate story points (use Fibonacci: 2, 3, 5, 8, 13)
+- Decide priority
+  - **P0** - Absolute highest priority (1/10)
+  - **P1** - Must complete in sprint (4/10)
+  - **P2** - Would like to complete in sprint (3/10)
+  - **P3** - Nice to have, not required (2/10)
+
+---
+
+## Tasks and Groups
+
+- **Backlog P0** - Elizabeth
+  - Adding all tasks to backlog
+  - Everyone create personal view
+  - Meeting for GitHub Backlog
+
+- **Sprint Cadence P0, 2** - Bruno
+  - Poll
+
+---
+
+### Infrastructure
+
+- **Build GitHub Repository P0, 8** - Sofia, Adji
+  - Python virtual environment setup, 3
+  - Architecture & setup P1, 8
+    - Readme, 2
+      - V0 draft the readme P3, 5
+- **Set up Branch Protection Rules P2, 5** - Elizabeth
+- **Set up Flask application skeleton P3, 8** - Elizabeth
+- **Set up testing framework P3, 8**
+
+---
+
+### Data
+
+- **Initial data exploration P0, 13** - Everyone
+  - All datasets, 8
+  - Remind ourselves how APIs work, 5
+  - Read documentation on OpenSanction API best practice, 5
+- **Data cleaning P2, 8** - Atul, Jishnu
+  - Selecting required variables, 5
+  - Developing data structure, 5
+
+---
+
+### Team Structure - Elizabeth, Atul, Sofia, Bruno
+
+- **Documentation P0, 13**
+  - DoD, 3
+  - Team Agreement, 5
+  - Backlog Best Practices, 3
+  - Coding Best Practices, 3
+    - Folder
+    - Code Style Standards SOP
+    - Code Review SOP
+  - Roadmap, 2
+  - Data Cleaning Process (Atul), 8
+    - API Best Practices & Protocols P2 (Bruno), 5
+    - Send an email to OpenSanctions
+  - Project Board, 2
+  - Sprint Cadence P0, 2
+    - Poll
+  - Communication SOPs, 3
+    - Email Template for Drew, 2
+    - Meeting Templates, 2
+  - Project Board
+    - Write README with setup instructions, 2
+    - Document dataset sources and description, 2
+    - Project Overview document, 2
+    - Develop Team Agreement, 2
+    - Review Team Agreement, 2
+    - Revise Team Agreement, 2
+    - Publish Team Agreement, 2
+
+---
+
+### First Feature
+
+- **Design basic UI/UX layout** - Backlog, 13
+- **Create one simple visualization** - Backlog, 13
+- **Build Flask route to serve data P3, 8** - Jishnu
+- **Create HTML template for visualization** - Backlog, 13
+- **Develop ML** - Backlog, 13
 <hr>
 <h3>2.4 Sprint 0 Goal Definition</h3>
 <ul>
