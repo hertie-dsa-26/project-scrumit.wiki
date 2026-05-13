@@ -8,3 +8,5 @@
 > > #### [ML Algorithm files](https://github.com/hertie-dsa-26/project-scrumit/wiki/Machine-Learning-Model-Files)
 > ### [Push/Pull Practices](https://github.com/hertie-dsa-26/project-scrumit/wiki/Push-Pull-Practices)
 > ### [Backlog Practices](https://github.com/hertie-dsa-26/project-scrumit/wiki/Backlog-Practices)
+
+## Sprint Planning minutes
