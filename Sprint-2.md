@@ -1,5 +1,5 @@
 <html><body>
-<!--StartFragment--><html><head></head><body><h1>Sprint 1 Planning Meeting</h1>
+<!--StartFragment--><html><head></head><body><h1>Sprint 2 Planning Meeting</h1>
 <blockquote>
 <p>**create whiteboard tab and upload all whiteboard photos into tab</p>
 </blockquote>
@@ -37,7 +37,7 @@ Friday | #daily-scrum | #daily-scrum | #daily-scrum
 <li>statistics</li>
 </ul>
 </li>
-<li>Confirmation of Scrum Split for final 3 sprints</li>
+<li>Confirmation of Scrum Split for final 2 sprints</li>
 </ul>
 <hr>
 <h2>PART 0: Check-In (~25 min)</h2>
