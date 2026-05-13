@@ -3,6 +3,7 @@
 > ### [Communication Protocol](https://github.com/hertie-dsa-26/project-scrumit/wiki/Communication-Protocol)
 > > ### [Sprint Planning Template](https://github.com/hertie-dsa-26/project-scrumit/wiki/Sprint-Planning-Template)
 > > ### [Sprint Retro / Demo Template](https://github.com/hertie-dsa-26/project-scrumit/wiki/Sprint-Retro---Demo-Template)
+> > ### [Sprint PO Update Template}(https://github.com/hertie-dsa-26/project-scrumit/wiki/Sprint-PO-Update-Template)
 > ### [Coding Best Practices](https://github.com/hertie-dsa-26/project-scrumit/wiki/Coding-Best-Practices)
 
 ## GitHub Workflow
