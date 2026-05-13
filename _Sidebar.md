@@ -1,7 +1,7 @@
 ## Teamwork Agreement
 > ### [Definition of Done](https://github.com/hertie-dsa-26/project-scrumit/wiki/Definition-of-Done)
 > ### [Communication Protocol](https://github.com/hertie-dsa-26/project-scrumit/wiki/Communication-Protocol)
-> > ### [Communication Protocol](https://github.com/hertie-dsa-26/project-scrumit/wiki/Communication-Protocol)
+> > ### [Sprint Planning Template](https://github.com/hertie-dsa-26/project-scrumit/wiki/Sprint-Planning-Template)
 > ### [Coding Best Practices](https://github.com/hertie-dsa-26/project-scrumit/wiki/Coding-Best-Practices)
 
 ## GitHub Workflow
