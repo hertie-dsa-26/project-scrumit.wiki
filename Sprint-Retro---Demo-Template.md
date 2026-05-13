@@ -19,7 +19,7 @@
 **Duration:** 1 hour   
 **When:**   
 **Where:**   
-**Sprint \[X\] Scrum Master:** Elizabeth Cassibry   
+**Sprint \[X\] Scrum Master:**   
 **Attendees:** 
 
 ***PRE-MEETING:*** 
